@@ -1,0 +1,17 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#f6f4f1;color:#222}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:#8b1e12;color:#fff}
+nav{display:flex;gap:6px;overflow-x:auto;padding:8px 12px;background:#fff;border-bottom:1px solid #ddd}
+main{max-width:960px;margin:auto;padding:16px}
+button{padding:9px 14px;border:1px solid #ccc;border-radius:8px;background:#fff;cursor:pointer;white-space:nowrap;font:inherit}
+button.primary,nav button.on{background:#8b1e12;color:#fff;border-color:#8b1e12}
+input,select{width:100%;padding:10px;border:1px solid #ccc;border-radius:8px;font:inherit;background:#fff}
+label{display:block;margin:0 0 10px;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:16px}
+.card{background:#fff;border-radius:10px;padding:14px;border:1px solid #e5e0da}.card b{display:block;font-size:22px}
+.scroll{overflow-x:auto;background:#fff;border-radius:10px;border:1px solid #e5e0da;margin-bottom:16px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:9px;text-align:left;border-bottom:1px solid #eee}
+td button{padding:5px 9px;margin:2px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:end;margin-bottom:12px}.bar label{margin:0}
+dialog{width:min(440px,94vw);border:0;border-radius:12px;padding:18px}.err{color:#b00020}
+.login{max-width:340px;margin:40px auto}
+@media print{header,nav,main,dialog button{display:none}dialog{position:static;border:0}}
